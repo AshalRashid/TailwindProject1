@@ -1,4 +1,10 @@
-# React + Vite
+# TailwindProject1
+
+A simple website built with Tailwind CSS and React.js using Vite.
+
+---
+
+## React + Vite Template
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
